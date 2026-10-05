@@ -1,0 +1,1 @@
+Intelligent Dead Reckoning (IDR) system for SIH: sensor-agnostic GNSS+INS fusion for Android and edge deployments, combining calibration, AI-based speed filtering, NHC/ZUPT constraints, and map matching for resilient positioning in GNSS-denied conditions.
